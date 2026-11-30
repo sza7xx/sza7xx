@@ -24,7 +24,7 @@ Atualmente, meu objetivo é **evoluir de NOC para SOC**, construindo ambientes e
 | Instituição | Escopo de Atuação |
 | :---------- | :---------------- |
 | **AIC SOLUÇÕES** | Suporte técnico nível 1/NOC N1 |
-| **Klebinho Cuidados Automotivo** | Trabalhei por 3 Anos começei lavando carros e me tornei responsável pela gestão e qualidade do local |
+| **Klebinho Cuidados Automotivo** | Atuei por três anos na empresa, iniciando minha trajetória na lavagem de veículos e assumindo posteriormente a responsabilidade pela gestão e pelo controle de qualidade da unidade. |
 | **Projetos pessoais** | LAB · Projeto-NOC |
 
 ---
