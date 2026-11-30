@@ -79,9 +79,6 @@ Lista completa em **[sza7xx/Certificates](https://github.com/sza7xx/Certificates
 
 <br/>
 
-<div align="center">
-  <img src="https://github.com/sza7xx/sza7xx/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
 
 ---
 
