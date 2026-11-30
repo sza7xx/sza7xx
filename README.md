@@ -3,44 +3,32 @@
 English version below ↓
 👋 Sobre mim
 
-Sou profissional de TI com foco em monitoramento (NOC), infraestrutura e automação. Gosto de transformar rotinas manuais em scripts confiáveis e de manter ambientes estáveis e bem observados.
-
-    🔭 Atualmente: [o que você faz hoje / estuda agora]
-    🛠️ Construindo: automações e ferramentas de monitoramento em Python
-    🎯 Em busca de: [tipo de vaga / oportunidade]
-    📍 [Cidade, UF] · Disponível para [remoto / híbrido / presencial]
+Sou estudante de Defesa cibernética e Redes de computadores. profissional de TI com foco em monitoramento (NOC), infraestrutura e automação.
+Quero me tornar um excelente profissional em defesa cibernética apoiando os dois lados Read/Blue Team. Atualmente estudo ferramentas protocolos e tudo que possa me desenvolver como um bom analista de infraestrutura. A final de nada vale um hacker sem redes.
 
 🧰 Tecnologias
 
-    💡 Ajuste a lista: deixe só o que você realmente usa. Ícones em shields.io / simpleicons.org.
-
 Área	Ferramentas
-Monitoramento / NOC	[Zabbix, Grafana, PRTG, ...]
-Redes	[TCP/IP, DNS, VPN, ...]
-Automação / Dev	Python, JavaScript, Git
-Sistemas	[Linux, Windows Server, ...]
+Monitoramento / NOC	[Zabbix, Grafana, Wazu]
+Redes	[TCP/IP, DNS, VPN, BGP, OSPF,RIP]
+Sistemas	[Linux, Samba, Windows Server,]
 🚀 Projetos em destaque
 Projeto	O que faz	Tecnologias
-Projeto-NOC	[1 frase: qual problema resolve e para quem]	[Python, ...]
-[Project Abundance] (repositório privado)	[Descrição curta. Ex.: serviço em Python com flush periódico e alertas de falha de RPC]	Python
-[AcellGo Site] (repositório privado)	[Descrição curta do site]	JavaScript
-
-    🔒 Alguns projetos são privados. Posso mostrar o código ou fazer uma demonstração sob pedido.
+Projeto-NOC	[1 frase: qual problema resolve e para quem]
 
 💼 Experiência profissional
 Período	Cargo · Empresa	O que fiz
-[Mês/Ano] – Atual	[Cargo] · [Empresa]	• [Resultado concreto, com número se possível]
-• [Ferramenta ou processo que você melhorou]
-[Mês/Ano] – [Mês/Ano]	[Cargo] · [Empresa]	• [Resultado]
-• [Resultado]
+05/01/2026 – Atual	[NOC-N1] · [AIC-Soluções]	• 
+• Criei um sistema de criação de assinatura de e-mail para clientes.
+• Reduzi a resposta a incidentes criando novos dashboards no Grafana com alertas sonoros.
+• Automatizei sistemas de backup, reduzindo a perca total de configurações de sistemas, projetos e dados.
 
-Dica: prefira resultados a tarefas. Em vez de "monitorava servidores", escreva "reduzi o tempo de resposta a incidentes em 30% com alertas automatizados".
 🎓 Formação e certificações
 
 Lista completa e organizada em 📜 sza7xx/Certificates.
 Ano	Certificação / Curso	Instituição
-[2026]	[Nome da certificação]	[Instituição]
-[2025]	[Nome do curso]	[Instituição]
+[2027]	[Nome da certificação]	[Instituição]
+[2029]	[Nome do curso]	[Instituição]
 
 Formação: [Curso] · [Instituição] · [Ano / cursando]
 📊 GitHub em números
