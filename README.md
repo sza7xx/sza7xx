@@ -1,4 +1,4 @@
-# Natan S. | [Seu Cargo]
+# Natan
 
 **NOC & Infraestrutura | Monitoramento, Cibersegurança & Redes de computadores**
 
@@ -10,15 +10,12 @@
 
 ### Sobre Mim
 
-Sou profissional de TI com foco em **NOC, monitoramento e infraestrutura**, com [X anos] de experiência prática. [Conte em 1 frase como começou na área.]
+Sou profissional de TI com foco em **NOC, monitoramento e infraestrutura**, com 1 ano de experiência prática. Sempre gostei de tecnologia.
 
-Meu foco principal está em **monitoramento de ambientes, resposta a incidentes e automação**, utilizando tecnologias como **Python, JavaScript, Linux e [ferramentas de monitoramento]**. [Se estiver estudando algo: "Atualmente estou aprofundando meus conhecimentos em ..."]
+Meu foco principal está em **monitoramento de ambientes, resposta a incidentes e proteção de dados**, utilizando tecnologias como **Python,Linux, Zabbix, Wazuh, OPNSense, Fortigate, Checkpoint**.
+Atualmente estou aprofundando meus conhecimentos em Redes de computadores e foco na CCNA 200-301.
 
-Um dos meus projetos é o **Project Abundance**, [1–2 frases: o que faz e qual problema resolve, sem expor detalhes sensíveis]. Também mantenho o **Projeto-NOC** e o repositório **Certificates**, onde reúno cursos, palestras e eventos de TI.
-
-Boa parte dos projetos em que trabalhei **não é pública**, por questões de **confidencialidade**. Por isso, os repositórios públicos não representam toda a minha experiência. Quando necessário, posso **comprovar a participação nesses projetos** respeitando os limites de cada trabalho.
-
-Atualmente, meu objetivo é **[ex.: evoluir de NOC para Infraestrutura/DevOps/Segurança]**, construindo ambientes estáveis, observáveis e automatizados.
+Atualmente, meu objetivo é **evoluir de NOC para SOC**, construindo ambientes estáveis, observáveis e automatizados.
 
 ---
 
@@ -26,9 +23,9 @@ Atualmente, meu objetivo é **[ex.: evoluir de NOC para Infraestrutura/DevOps/Se
 
 | Instituição | Escopo de Atuação |
 | :---------- | :---------------- |
-| **[Empresa atual]** | [Cargo. Monitoramento 24x7, tratamento de incidentes, automações em Python...] |
-| **[Empresa anterior]** | [Cargo. O que você fazia e o resultado.] |
-| **Projetos pessoais** | Project Abundance (Python) · AcellGo Site (JavaScript) · Projeto-NOC |
+| **AIC SOLUÇÕES** | Suporte técnico nível 1/NOC N1 |
+| **Klebinho Cuidados Automotivo** | Trabalhei por 3 Anos começei lavando carros e me tornei responsável pela gestão e qualidade do local |
+| **Projetos pessoais** | LAB · Projeto-NOC |
 
 ---
 
@@ -69,8 +66,8 @@ Lista completa em **[sza7xx/Certificates](https://github.com/sza7xx/Certificates
 
 | Ano | Certificação / Curso | Instituição |
 | :-- | :------------------- | :---------- |
-| [2026] | [Nome] | [Instituição] |
-| [2025] | [Nome] | [Instituição] |
+| [2027] | [Defesa Cibernética] | [Senac] |
+| [2028] | [Redes de Computadores] | [Estácio] |
 
 ---
 
