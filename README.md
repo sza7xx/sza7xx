@@ -66,8 +66,8 @@ Lista completa em **[sza7xx/Certificates](https://github.com/sza7xx/Certificates
 
 | Ano | Certificação / Curso | Instituição |
 | :-- | :------------------- | :---------- |
-| [2027] | [Defesa Cibernética] | [Senac] |
-| [2028] | [Redes de Computadores] | [Estácio] |
+| 2027 | Defesa Cibernética | Senac |
+| 2028 | Redes de Computadores | Estácio |
 
 ---
 
